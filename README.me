@@ -1,0 +1,75 @@
+# API REST Pedidos
+
+Proyecto backend desarrollado con Node.js, Express y SQLite.
+
+## Tecnologías utilizadas
+
+- Node.js
+- Express
+- SQLite
+- Postman
+
+## Funcionalidades
+
+### CRUD Clientes
+- Obtener clientes
+- Crear clientes
+- Actualizar clientes
+- Eliminar clientes
+
+### CRUD Pedidos
+- Obtener pedidos
+- Crear pedidos
+- Actualizar pedidos
+- Eliminar pedidos
+
+## Base de datos
+
+La base de datos utiliza SQLite e implementa relación entre tablas mediante llave foránea.
+
+Tablas:
+- clientes
+- pedidos
+
+Relación:
+- pedidos.cliente_id → clientes.id_cliente
+
+## Instalación
+
+```bash
+npm install
+```
+
+## Ejecutar servidor
+
+```bash
+npm run dev
+```
+
+Servidor:
+```bash
+http://localhost:3000
+```
+
+## Endpoints
+
+### Clientes
+- GET /clientes
+- POST /clientes
+- PUT /clientes/:id
+- DELETE /clientes/:id
+
+### Pedidos
+- GET /pedidos
+- POST /pedidos
+- PUT /pedidos/:id
+- DELETE /pedidos/:id
+
+## Pruebas realizadas
+
+Las pruebas fueron realizadas utilizando Postman verificando:
+- Métodos HTTP
+- Operaciones CRUD
+- Relación entre tablas
+- Validación de datos
+- Conexión con base de datos SQLite
